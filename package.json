@@ -1,6 +1,6 @@
 {
   "name": "self-destructing-cache",
-  "version": "3.0.13",
+  "version": "3.0.14",
   "description": "An extension which deletes cookies and cache after closing a site.",
   "keywords": [
     "chrome",
@@ -35,11 +35,11 @@
     "postinstall": "wxt prepare"
   },
   "dependencies": {
-    "vue": "^3.5.45"
+    "vue": "^3.5.46"
   },
   "devDependencies": {
     "@wxt-dev/module-vue": "^1.0.3",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.95.0",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",
     "vue-tsc": "^3.3.14",
